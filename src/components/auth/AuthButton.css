@@ -1,0 +1,53 @@
+.auth-signin {
+  width: 100%;
+  justify-content: center;
+  gap: var(--space-sm);
+  font-size: var(--text-sm);
+}
+
+.auth-user {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-sm);
+  border-radius: var(--radius-md);
+  transition: background var(--transition-fast);
+}
+
+.auth-user:hover {
+  background: var(--surface-hover);
+}
+
+.auth-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--border);
+}
+
+.auth-user-info {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.auth-name {
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.auth-signout {
+  color: var(--text-tertiary);
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+  text-align: left;
+  transition: color var(--transition-fast);
+}
+
+.auth-signout:hover {
+  color: var(--danger);
+}

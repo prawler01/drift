@@ -1,0 +1,60 @@
+.ai-summary {
+  background: linear-gradient(135deg, var(--bg-secondary), var(--accent-glow));
+  border: 1px solid rgba(229, 166, 78, 0.2);
+  border-radius: var(--radius-lg);
+  padding: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-md);
+}
+
+.ai-summary-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ai-summary-badge {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.ai-summary-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ai-summary-message {
+  font-size: var(--text-sm);
+  color: var(--text-primary);
+  line-height: 1.5;
+}
+
+.ai-summary-suggestion {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.ai-summary-suggestion strong {
+  color: var(--accent);
+}
+
+.ai-summary-loading {
+  height: 40px;
+  display: flex;
+  align-items: center;
+}
+
+.ai-summary-shimmer {
+  width: 200px;
+  height: 12px;
+  background: linear-gradient(90deg, var(--bg-tertiary) 25%, var(--border) 50%, var(--bg-tertiary) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: var(--radius-sm);
+}

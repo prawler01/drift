@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "381843481626",
+    "project_id": "drift-1381e",
+    "storage_bucket": "drift-1381e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:381843481626:android:d29c85e4cea6c04e731da3",
+        "android_client_info": {
+          "package_name": "com.drift.drift_android"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "381843481626-m11dua9gcdhmnl5rsulssadbpff5pn7n.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.drift.drift_android",
+            "certificate_hash": "9e3d79fa1401893a37f55f76825769d8d736b088"
+          }
+        },
+        {
+          "client_id": "381843481626-iitt4smf4m83blusqh9ladil7ggjotli.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAtxq6PwNZEPIBlVq_ePLyRywd9wniIavg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "381843481626-iitt4smf4m83blusqh9ladil7ggjotli.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

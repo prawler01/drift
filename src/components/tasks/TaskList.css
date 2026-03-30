@@ -1,0 +1,25 @@
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  padding-bottom: var(--space-3xl);
+}
+
+.task-list-active {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.task-list-completed {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: var(--space-md);
+}
+
+.task-list-section-header {
+  padding: var(--space-sm) 0;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: var(--space-sm);
+}

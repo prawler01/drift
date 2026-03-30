@@ -1,0 +1,35 @@
+.checkbox {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+
+.checkbox:hover {
+  background: var(--surface-hover);
+  transform: scale(1.1);
+}
+
+.checkbox:active {
+  transform: scale(0.9);
+}
+
+.checkbox.checked:hover {
+  opacity: 0.8;
+}
+
+.checkbox svg rect {
+  transition: all var(--transition-base);
+}
+
+.checkbox:hover svg rect {
+  stroke: var(--check-color, var(--accent));
+}
